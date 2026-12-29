@@ -59,3 +59,12 @@ Competitor ratings and review volumes reflect the research collection period and
 
 ---
 **Project Type:** Business Analysis | Hospitality | Market Research | Operational Improvement
+
+
+
+
+## Power BI Dashboard
+
+[View the Dashboard (PDF)](PowerBI/Udaipur_Hospitality_Business_Analysis_Dashboard.pdf)
+
+[Download the Editable Power BI Report](PowerBI/Udaipur_Hospitality_Competitor_Analysis.pbix)
