@@ -1,4 +1,4 @@
-# Udaipur Hospitality Business Analysis
+# Hospitality Business Analysis & Operational Improvement
 
 ## Project Overview
 A practical Business Analyst project based on a 20-day volunteering engagement with a hospitality business in Udaipur, Rajasthan.
