@@ -1,6 +1,6 @@
-# Power BI Dashboard
+# Hospitality Business Analysis & Operational Improvement
 
-This folder contains the Power BI report developed for the Udaipur Hospitality Business Analysis project.
+This folder contains the Power BI dashboard developed for the Hospitality Business Analysis & Operational Improvement project, based on a hospitality business engagement in Udaipur, Rajasthan.
 
 ## Dashboard Pages
 1. Competitor Analysis
